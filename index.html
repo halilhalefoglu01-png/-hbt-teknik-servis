@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#06101f">
+<meta name="description" content="HBT Teknik Servis Antakya TV, elektronik ve beyaz eşya servis hizmetleri.">
+<title>HBT Teknik Servis | Antakya</title>
+<style>
+:root{--bg:#050b14;--panel:#0b1728;--panel2:#10233b;--blue:#08a9ff;--cyan:#20d7ff;--text:#f4f8ff;--muted:#a9b8ca;--line:rgba(48,181,255,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif;line-height:1.6}a{text-decoration:none;color:inherit}button,input,textarea,select{font:inherit}.wrap{width:min(1140px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(4,10,18,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-size:25px;font-weight:900}.brand span{display:block;color:var(--cyan);font-size:11px;letter-spacing:3px}nav{display:flex;gap:20px;font-size:14px}nav a:hover{color:var(--cyan)}
+.btn{display:inline-flex;justify-content:center;align-items:center;padding:12px 19px;border:0;border-radius:30px;background:linear-gradient(110deg,#087de0,#11c8f5);color:#00101e;font-weight:800;cursor:pointer}.secondary{background:transparent;color:white;border:1px solid var(--line)}
+.hero{padding:75px 0;background:radial-gradient(ellipse at 75% 35%,#0874a744,transparent 45%),#071426}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.eyebrow{color:var(--cyan);font-weight:bold;letter-spacing:2px;font-size:12px}h1{font-size:clamp(38px,5vw,65px);line-height:1.08;margin:15px 0}h1 em{color:var(--cyan);font-style:normal}.lead{font-size:18px;color:#c2d0df}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.visual{padding:25px;border-radius:25px;background:linear-gradient(145deg,#153d5c,#071421);border:1px solid var(--line)}.chip{height:210px;display:grid;place-items:center;font-size:85px;border-radius:18px;background:#071b30}.visual-bottom{display:flex;justify-content:space-between;gap:10px;margin-top:15px;color:var(--muted);font-size:13px}.visual-bottom strong{display:block;color:white;font-size:16px}
+section{padding:65px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 35px}.section-head h2{font-size:36px;margin:8px 0}.section-head p{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:23px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#10233b,#07111e);transition:.25s}.card:hover{transform:translateY(-5px);border-color:var(--cyan)}.icon{font-size:35px;margin-bottom:10px}.card h3{margin:0 0 7px}.card p{margin:0;color:var(--muted);font-size:14px}
+.about{background:linear-gradient(120deg,#08243e99,#050b14);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about h2{font-size:35px;line-height:1.2}.about p{color:var(--muted)}.features{display:grid;grid-template-columns:1fr 1fr;gap:12px}.feature{padding:17px;border:1px solid var(--line);border-radius:14px;background:#081626}.feature b{display:block;color:var(--cyan)}.feature span{font-size:13px;color:var(--muted)}
+.form-box{max-width:720px;margin:auto;padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--panel)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:14px;color:#dce8f6}input,textarea,select{width:100%;padding:13px;border-radius:10px;border:1px solid var(--line);background:#06111f;color:white;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--cyan)}textarea{min-height:110px;resize:vertical}.form-box button{margin-top:18px;width:100%}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.gallery-item{overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--panel)}.gallery-item img{width:100%;height:210px;object-fit:cover;display:block}.gallery-item div{padding:13px}.gallery-item p{color:var(--muted);margin:0;font-size:13px}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.review{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}.stars{color:#ffc94b;font-size:20px}.review small{color:var(--muted)}.contact-box{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:30px;border-radius:20px;background:linear-gradient(110deg,#092746,#071421);border:1px solid var(--line)}.contact-box h2{margin:0}
+footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.wa-float{position:fixed;right:18px;bottom:18px;z-index:30;background:#16c66b;color:#032414;padding:14px 20px;border-radius:30px;font-weight:bold}
+.admin-button{background:#142b43;color:#d8f4ff;border:1px solid var(--line);padding:9px 14px;border-radius:10px;cursor:pointer}#adminPanel{display:none;position:fixed;inset:0;z-index:50;background:#020812f5;overflow:auto;padding:20px}.admin-content{max-width:900px;margin:30px auto}.admin-card{background:var(--panel);padding:20px;border:1px solid var(--line);border-radius:15px;margin:15px 0}.admin-card p{color:var(--muted)}.admin-actions{display:flex;gap:8px;flex-wrap:wrap}.admin-content button{padding:9px 14px;border:0;border-radius:8px;cursor:pointer;font-weight:bold}.danger{background:#a92d3d;color:white}.success{background:#087c55;color:white}.status{color:var(--cyan)}.empty{color:var(--muted);text-align:center;padding:20px}
+@media(max-width:850px){nav{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.cards,.gallery-grid,.reviews-grid{grid-template-columns:repeat(2,1fr)}.contact-box{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.hero{padding:50px 0}.cards,.gallery-grid,.reviews-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.visual{padding:16px}.chip{height:160px}.brand{font-size:21px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#anasayfa">HBT <span>TEKNİK SERVİS</span></a>
+<nav><a href="#anasayfa">Ana Sayfa</a><a href="#hizmetler">Hizmetler</a><a href="#galeri">Galeri</a><a href="#yorumlar">Yorumlar</a><a href="#iletisim">İletişim</a></nav>
+<a class="btn" href="tel:+905079377679">☎ 0507 937 76 79</a>
+</div></header>
+<main>
+<section class="hero" id="anasayfa"><div class="wrap hero-grid"><div>
+<div class="eyebrow">ANTAKYA • TEKNİK SERVİS</div><h1>Bahane değil,<br><em>çözüm üretiyoruz.</em></h1>
+<p class="lead">Televizyon, elektronik cihaz ve beyaz eşya ihtiyaçlarınız için güvenilir teknik servis desteği.</p>
+<div class="hero-actions"><a class="btn" href="https://wa.me/905079377679">WhatsApp'tan Ulaşın</a><a class="btn secondary" href="#talep">Servis Talebi Oluştur</a></div>
+</div><div class="visual"><div class="chip">🛠️ 💻</div><div class="visual-bottom"><div><strong>HBT Teknik Servis</strong>Elektronik cihaz desteği</div><div><strong>Antakya</strong>Yerinde hizmet</div></div></div></div></section>
+<section id="hizmetler"><div class="wrap"><div class="section-head"><div class="eyebrow">NELER YAPIYORUZ?</div><h2>Hizmetlerimiz</h2><p>İhtiyacınıza uygun teknik servis desteği.</p></div><div class="cards">
+<article class="card"><div class="icon">📺</div><h3>TV Tamiri</h3><p>Televizyon arızalarının kontrolü ve tamiri.</p></article>
+<article class="card"><div class="icon">🧰</div><h3>TV Montajı</h3><p>Televizyon kurulum ve montaj hizmeti.</p></article>
+<article class="card"><div class="icon">🛡️</div><h3>Ekran Koruyucu</h3><p>Televizyon ekran koruyucu takma hizmeti.</p></article>
+<article class="card"><div class="icon">📡</div><h3>Uydu Ayarı</h3><p>Uydu ve kanal ayarlarının yapılması.</p></article>
+<article class="card"><div class="icon">🧊</div><h3>Beyaz Eşya</h3><p>Beyaz eşya bakım ve tamir desteği.</p></article>
+<article class="card"><div class="icon">🔌</div><h3>Elektronik Kart</h3><p>Elektronik devre kartlarının kontrolü ve tamiri.</p></article>
+<article class="card"><div class="icon">🎛️</div><h3>TV Kumandası</h3><p>Televizyon kumandası satışı.</p></article>
+</div></div></section>
+<section class="about" id="hakkimizda"><div class="wrap about-grid"><div><div class="eyebrow">HBT TEKNİK SERVİS</div><h2>Teknolojide güvenilir çözüm ortağınız.</h2><p>Televizyon, elektronik cihaz ve beyaz eşya alanlarında servis desteği sunuyoruz.</p><p><strong>Hizmet bölgesi:</strong> Antakya ve çevresi.</p></div><div class="features">
+<div class="feature"><b>Hızlı İletişim</b><span>Telefon ve WhatsApp.</span></div><div class="feature"><b>Çözüm Odaklı</b><span>İhtiyaca uygun servis.</span></div><div class="feature"><b>Çoklu Hizmet</b><span>TV, uydu ve elektronik.</span></div><div class="feature"><b>Yerel Servis</b><span>Antakya ve çevresi.</span></div>
+</div></div></section>
+<section id="talep"><div class="wrap"><div class="section-head"><div class="eyebrow">ONLINE SERVİS</div><h2>Servis Talebi Oluştur</h2><p>Bilgilerinizi girin. Talebiniz WhatsApp üzerinden işletmeye gönderilsin.</p></div>
+<form class="form-box" id="serviceForm"><div class="form-grid">
+<div class="field"><label for="customer">Adınız Soyadınız</label><input id="customer" required maxlength="80" autocomplete="name" placeholder="Adınız Soyadınız"></div>
+<div class="field"><label for="phone">Telefon Numaranız</label><input id="phone" type="tel" required maxlength="25" autocomplete="tel" placeholder="05XX XXX XX XX"></div>
+<div class="field"><label for="device">Cihaz Türü</label><select id="device" required><option value="">Cihaz seçin</option><option>Televizyon</option><option>Buzdolabı</option><option>Çamaşır Makinesi</option><option>Bulaşık Makinesi</option><option>Uydu Sistemi</option><option>Elektronik Kart</option><option>Diğer</option></select></div>
+<div class="field"><label for="district">İlçe / Mahalle</label><input id="district" required maxlength="120" placeholder="Örn. Antakya"></div>
+<div class="field full"><label for="problem">Arıza Açıklaması</label><textarea id="problem" required maxlength="1000" placeholder="Cihazınızdaki sorunu anlatın..."></textarea></div>
+</div><button class="btn" type="submit">WhatsApp ile Talep Gönder</button><p id="requestMessage" class="status" aria-live="polite"></p></form>
+</div></section>
+<section id="galeri" class="about"><div class="wrap"><div class="section-head"><div class="eyebrow">ÇALIŞMALARIMIZ</div><h2>Fotoğraf Galerisi</h2><p>Servis çalışmalarımızdan örnek görseller.</p></div><div class="gallery-grid" id="galleryGrid"></div></div></section>
+<section id="yorumlar"><div class="wrap"><div class="section-head"><div class="eyebrow">MÜŞTERİ MEMNUNİYETİ</div><h2>Müşteri Yorumları</h2><p>Hizmet deneyiminizi bizimle paylaşın.</p></div><div class="reviews-grid" id="reviewsGrid"></div>
+<div class="form-box" style="margin-top:30px"><h3>Yorumunuzu Yazın</h3><form id="reviewForm">
+<div class="field"><label for="reviewName">Adınız</label><input id="reviewName" required maxlength="50" placeholder="Adınız"></div>
+<div class="field" style="margin-top:12px"><label for="rating">Puanınız</label><select id="rating"><option value="5">★★★★★ - 5 yıldız</option><option value="4">★★★★ - 4 yıldız</option><option value="3">★★★ - 3 yıldız</option><option value="2">★★ - 2 yıldız</option><option value="1">★ - 1 yıldız</option></select></div>
+<div class="field" style="margin-top:12px"><label for="reviewText">Yorumunuz</label><textarea id="reviewText" required maxlength="500" placeholder="Deneyiminizi anlatın..."></textarea></div>
+<button class="btn" type="submit">Yorumu Gönder</button><p id="reviewMessage" class="status" aria-live="polite"></p>
+</form></div></div></section>
+<section id="iletisim"><div class="wrap"><div class="contact-box"><div><div class="eyebrow">BİZE ULAŞIN</div><h2>Bir servis ihtiyacınız mı var?</h2><p>Mehmet Halefoglu • Antakya / Hatay</p><h2 style="color:var(--cyan)">0507 937 76 79</h2></div><div class="hero-actions"><a class="btn" href="tel:+905079377679">Hemen Ara</a><a class="btn" href="https://wa.me/905079377679">WhatsApp</a></div></div></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 HBT Teknik Servis. Tüm hakları saklıdır.</span><span>Antakya / Hatay • 0507 937 76 79</span><button class="admin-button" type="button" onclick="openAdmin()">Yönetici Paneli</button></div></footer>
+<a class="wa-float" href="https://wa.me/905079377679">WhatsApp</a>
+<div id="adminPanel"><div class="admin-content">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><h1 style="font-size:30px">HBT Yönetim Paneli</h1><button class="danger" type="button" onclick="closeAdmin()">Kapat ✕</button></div>
+<div class="admin-card"><h2>📋 Servis Talepleri</h2><div id="requestsList"></div></div>
+<div class="admin-card"><h2>⭐ Yorum Yönetimi</h2><div id="adminReviews"></div></div>
+<div class="admin-card"><h2>🖼️ Galeri Yönetimi</h2><p>Fotoğraf bağlantısı ekleyerek galeriye yeni içerik ekleyebilirsin.</p><input id="galleryUrl" type="url" placeholder="Fotoğraf URL adresi"><input id="galleryTitle" maxlength="100" placeholder="Fotoğraf başlığı" style="margin-top:10px"><button class="success" type="button" onclick="addGallery()" style="margin-top:10px">Galeriye Ekle</button><div id="adminGallery"></div></div>
+<p class="status">Bilgi: Bu sürüm kayıtları yalnızca bu tarayıcıdaki cihazda saklar. Ortak ve güvenli yönetim için veritabanı bağlantısı gerekir.</p>
+</div></div>
+<script>
+"use strict";
+const STORE={requests:"hbt_requests_v1",reviews:"hbt_reviews_v1",gallery:"hbt_gallery_v1"};
+const BASE_GALLERY=[
+{url:"https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=700",title:"Televizyon Servisi"},
+{url:"https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=700",title:"Elektronik Çalışma"},
+{url:"https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=700",title:"Teknik Servis"}
+];
+function getData(key){try{const value=JSON.parse(localStorage.getItem(key)||"[]");return Array.isArray(value)?value:[]}catch(e){return[]}}
+function saveData(key,data){try{localStorage.setItem(key,JSON.stringify(data));return true}catch(e){alert("Tarayıcı depolama alanına kaydedilemedi.");return false}}
+function safeText(value){return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]))}
+function safeImageUrl(value){try{const u=new URL(value);return ["https:","http:"].includes(u.protocol)?u.href:""}catch(e){return""}}
+function makeWhatsAppUrl(message){return "https://wa.me/905079377679?text="+encodeURIComponent(message)}
+
+document.getElementById("serviceForm").addEventListener("submit",function(e){
+e.preventDefault();
+const request={id:Date.now(),name:document.getElementById("customer").value.trim(),phone:document.getElementById("phone").value.trim(),device:document.getElementById("device").value,district:document.getElementById("district").value.trim(),problem:document.getElementById("problem").value.trim(),date:new Date().toLocaleString("tr-TR")};
+if(!request.name||!request.phone||!request.device||!request.district||!request.problem)return;
+const requests=getData(STORE.requests);requests.unshift(request);saveData(STORE.requests,requests);
+const message=`Merhaba HBT Teknik Servis, servis talebim var.\nAd: ${request.name}\nTelefon: ${request.phone}\nCihaz: ${request.device}\nAdres: ${request.district}\nArıza: ${request.problem}`;
+document.getElementById("requestMessage").textContent="WhatsApp açılıyor. Mesajı göndermek için WhatsApp'ta Gönder'e basın.";
+window.open(makeWhatsAppUrl(message),"_blank","noopener");
+this.reset();
+});
+
+document.getElementById("reviewForm").addEventListener("submit",function(e){
+e.preventDefault();
+const review={id:Date.now(),name:document.getElementById("reviewName").value.trim(),rating:Number(document.getElementById("rating").value),text:document.getElementById("reviewText").value.trim(),approved:false};
+if(!review.name||!review.text)return;
+const reviews=getData(STORE.reviews);reviews.unshift(review);
+if(saveData(STORE.reviews,reviews)){document.getElementById("reviewMessage").textContent="Yorumunuz alındı. Yayınlanmadan önce yönetici onayı gereklidir.";this.reset();renderReviews()}
+});
+function renderReviews(){
+const reviews=getData(STORE.reviews).filter(r=>r.approved===true);
+const grid=document.getElementById("reviewsGrid");
+if(!reviews.length){grid.innerHTML='<p class="empty">Henüz yayınlanmış yorum bulunmuyor.</p>';return}
+grid.innerHTML=reviews.map(r=>`<div class="review"><div class="stars">${"★".repeat(Math.max(1,Math.min(5,Number(r.rating)||5)))}</div><p>${safeText(r.text)}</p><small>${safeText(r.name)}</small></div>`).join("");
+}
+function renderGallery(){
+const items=getData(STORE.gallery).filter(x=>safeImageUrl(x.url));
+const grid=document.getElementById("galleryGrid");
+grid.innerHTML=[...BASE_GALLERY,...items].map(item=>`<div class="gallery-item"><img src="${safeText(safeImageUrl(item.url))}" alt="${safeText(item.title)}" loading="lazy"><div><strong>${safeText(item.title)}</strong></div></div>`).join("");
+}
+function addGallery(){
+const url=safeImageUrl(document.getElementById("galleryUrl").value.trim());
+const title=document.getElementById("galleryTitle").value.trim();
+if(!url){alert("Geçerli bir http veya https fotoğraf bağlantısı gir.");return}
+if(!title){alert("Fotoğraf başlığını yaz.");return}
+const items=getData(STORE.gallery);items.unshift({id:Date.now(),url,title});
+if(saveData(STORE.gallery,items)){document.getElementById("galleryUrl").value="";document.getElementById("galleryTitle").value="";renderGallery();renderAdminGallery()}
+}
+function openAdmin(){document.getElementById("adminPanel").style.display="block";renderAdmin()}
+function closeAdmin(){document.getElementById("adminPanel").style.display="none"}
+function renderAdmin(){renderRequests();renderAdminReviews();renderAdminGallery()}
+function renderRequests(){
+const requests=getData(STORE.requests),box=document.getElementById("requestsList");
+if(!requests.length){box.innerHTML='<p class="empty">Henüz servis talebi yok.</p>';return}
+box.innerHTML=requests.map(r=>`<div class="admin-card"><strong>${safeText(r.name)}</strong><p>Telefon: ${safeText(r.phone)}</p><p>Cihaz: ${safeText(r.device)}</p><p>Bölge: ${safeText(r.district)}</p><p>Arıza: ${safeText(r.problem)}</p><small>${safeText(r.date)}</small><div class="admin-actions" style="margin-top:12px"><button class="success" type="button" onclick="contactRequest(${Number(r.id)})">WhatsApp</button><button class="danger" type="button" onclick="deleteRequest(${Number(r.id)})">Sil</button></div></div>`).join("");
+}
+function contactRequest(id){
+const r=getData(STORE.requests).find(x=>Number(x.id)===Number(id));if(!r)return;
+const digits=String(r.phone).replace(/\D/g,"");const target=digits.startsWith("0")?"9"+digits:digits.startsWith("90")?digits:"90"+digits;
+window.open("https://wa.me/"+target+"?text="+encodeURIComponent(`Merhaba ${r.name}, HBT Teknik Servis'ten servis talebiniz hakkında ulaşıyoruz.`),"_blank","noopener");
+}
+function deleteRequest(id){if(!confirm("Bu talep silinsin mi?"))return;saveData(STORE.requests,getData(STORE.requests).filter(r=>Number(r.id)!==Number(id)));renderRequests()}
+function renderAdminReviews(){
+const reviews=getData(STORE.reviews),box=document.getElementById("adminReviews");
+if(!reviews.length){box.innerHTML='<p class="empty">Henüz yorum yok.</p>';return}
+box.innerHTML=reviews.map(r=>`<div class="admin-card"><strong>${safeText(r.name)}</strong><p>${"★".repeat(Math.max(1,Math.min(5,Number(r.rating)||5)))}</p><p>${safeText(r.text)}</p><small>${r.approved?"Yayında":"Onay bekliyor"}</small><div class="admin-actions" style="margin-top:12px">${r.approved?'':`<button class=
